@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="hr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kino ulaznice</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <p class="sala">Dvorana 2</p>
+    <h1>Kino ulaznice</h1>
+</header>
+
+<main>
+    <section class="film">
+        <p class="termin">18:30</p>
+        <h2>Zlatni sat</h2>
+        <p>Večernja projekcija</p>
+    </section>
+
+    <form>
+        <p class="cijene">Odrasli 8 € · Djeca 5 € · Studenti 6 €</p>
+
+        <div class="red">
+            <label for="odrasli">Odrasli</label>
+            <input type="number" id="odrasli" value="0" min="0">
+        </div>
+
+        <div class="red">
+            <label for="djeca">Djeca</label>
+            <input type="number" id="djeca" value="0" min="0">
+        </div>
+
+        <div class="red">
+            <label for="studenti">Studenti</label>
+            <input type="number" id="studenti" value="0" min="0">
+        </div>
+
+        <label class="kvacica" for="studentski">
+            <input type="checkbox" id="studentski">
+            Imam studentsku iskaznicu
+        </label>
+
+        <fieldset>
+            <legend>Način plaćanja</legend>
+            <label for="gotovina">
+                <input type="radio" name="nacin" id="gotovina">
+                Gotovina
+            </label>
+            <label for="kartica">
+                <input type="radio" name="nacin" id="kartica">
+                Kartica
+            </label>
+        </fieldset>
+
+        <button type="button" onclick="izracunaj();">Izračunaj</button>
+    </form>
+
+    <p id="rezultat">Račun će se prikazati ovdje.</p>
+    <p class="napomena">Pravila računa su u datoteci script.js. Tu izračunaj iznos.</p>
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>
